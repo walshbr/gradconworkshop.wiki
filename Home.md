@@ -1,0 +1,15 @@
+Welcome to the gradconworkshop wiki!
+
+**Some Installation Notes**
+For newbies: I'm working in Terminal (on Mac), typing the following at the command line. The # sign marks comments (you don't need to type these). And don't type the ">". That's my representation of the command line!
+
+I'm working with an anaconda installation of Python. I had Jupyter and NLTK installed but not spaCy. Here is a bit of the troubleshooting I had to do to run Brandon's scrupts in a Python Notebook locally--I hope that it is edifying:
+
+> git clone https://github.com/walshbr/gradconworkshop.git #clones repository, puts copy in the folder gradconworkshop
+> ls gradconworkshop # show the cloned files
+> jupyter notebook GradConWorkshop.ipynb #launches a Python notebook in your browser
+
+Here I switched over to the notebook and ran the code in the various cells. All went well until I got to the cell "In [17]". Then I got two module errors (the first told me I couldn't import spaCy the second told me that there was "No module named en"). I was sent me back to the terminal twice.
+
+> pip install -U spacy
+> python -m spacy download en
