@@ -4,7 +4,7 @@ Welcome to the gradconworkshop wiki!
 
 For newbies: I'm working in Terminal (on Mac), typing the following at the command line. The # sign marks comments (you don't need to type these).
 
-I'm working with an anaconda installation of Python. I had Jupyter and NLTK installed but not spaCy. Here is a bit of the troubleshooting I had to do to run Brandon's scrupts in a Python Notebook locally--I hope that it is edifying:
+I'm working with an anaconda installation of Python. I had Jupyter and NLTK installed but not spaCy. Here is a bit of the troubleshooting I had to do to run Brandon's scripts in a Python Notebook locally--I hope that it is edifying:
 
 > git clone https://github.com/walshbr/gradconworkshop.git #clones repository, puts copy in the folder gradconworkshop
 
