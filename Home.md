@@ -12,7 +12,7 @@ I'm working with an anaconda installation of Python. I had Jupyter and NLTK (the
 
 > jupyter notebook GradConWorkshop.ipynb #launches a Python notebook in your browser
 
-Here I switched over to the notebook and ran the code in the various cells. All went well until I got to the cell "In [17]". Then I got two module errors (the first told me I couldn't import spaCy the second told me that there was "No module named en"). I was sent me back to the terminal twice.
+Here I switched over to the notebook and ran the code in the various cells. All went well until I got to the cell "In [17]". Then I got two module errors (the first told me I couldn't import spaCy, the second told me that there was "No module named en"). I was sent me back to the terminal twice.
 
 > pip install -U spacy # download and install the package spaCy
 
