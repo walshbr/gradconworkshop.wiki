@@ -24,4 +24,5 @@ If you need likewise to install Jupyter notebooks and the NLTK module, you'll al
 
 > pip install nltk # installs the NLTK platform
 
-There is likely a more straightforward way to do this. Here's an installation guide from the spaCy developers: https://spacy.io/usage/models
+Here's an installation guide from the spaCy developers: https://spacy.io/usage/models:
+And here's more information about NLTK: https://www.nltk.org
